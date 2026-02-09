@@ -1,0 +1,30 @@
+{
+  "name": "mcp-owasp-cheatsheets",
+  "version": "1.0.0",
+  "description": "MCP server that exposes OWASP Cheat Sheets as resources",
+  "main": "dist/server.js",
+  "type": "module",
+  "packageManager": "pnpm@9.0.0",
+  "scripts": {
+    "init": "git clone https://github.com/OWASP/CheatSheetSeries.git owasp-cheatsheets",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "tsc --watch",
+    "refresh": "cd owasp-cheatsheets && git pull && cd .."
+  },
+  "keywords": [
+    "mcp",
+    "owasp",
+    "security",
+    "cheatsheets"
+  ],
+  "author": "Brandon Hedrick <brah.edrick@proton.me>",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3"
+  }
+}
